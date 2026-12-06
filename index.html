@@ -101,7 +101,7 @@ const envIcon=document.getElementById('envIcon');
 openBtn.addEventListener('click',()=>{
   const opened=letter.classList.toggle('show');
   envIcon.textContent=opened?'💗':'💌';
-  document.getElementById('tapHint').textContent=opened?'A little note, from the heart.':'There's a little note for you. Tap the envelope ♡';
+  document.getElementById('tapHint').textContent=opened?'A little note, from the heart.':"There's a little note for you. Tap the envelope ♡";
   if(opened) letter.scrollIntoView({behavior:'smooth',block:'nearest'});
 });
 const field=document.getElementById('playfield'),scoreEl=document.getElementById('score'),result=document.getElementById('result'),hint=document.getElementById('gameHint');
